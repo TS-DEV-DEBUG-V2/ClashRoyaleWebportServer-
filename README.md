@@ -1,3 +1,4 @@
+# IF YOU WANT THE ACTUAL GAME: https://github.com/ts-dev-debug-v2/ClashRoyaleWebport
 # Clash Royale Webport Server
 
 The multiplayer server for the Clash Royale web port by TS (https://nostaliga.fun). It keeps the accounts and cloud saves, and
